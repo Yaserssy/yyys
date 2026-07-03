@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: ytx-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python ytx_5m_bot.py

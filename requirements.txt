@@ -1,0 +1,4 @@
+asyncio
+yfinance
+google-genai
+python-telegram-bot
